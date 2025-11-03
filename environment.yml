@@ -1,0 +1,10 @@
+name: tg_simple
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - python-telegram-bot
+      - groq
+      - python-dotenv
